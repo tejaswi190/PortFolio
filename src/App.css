@@ -1,0 +1,25 @@
+/* Alternating section backgrounds for depth */
+#about,
+#projects,
+#achievements {
+  background: var(--bg-section);
+}
+
+#experience,
+#education,
+#skills,
+#contact {
+  background: var(--bg-dark);
+}
+
+/* Staggered fade-in delays for grid children */
+.about__grid .fade-in:nth-child(2) { transition-delay: 0.15s; }
+.about__grid .fade-in:nth-child(3) { transition-delay: 0.3s; }
+
+.projects__grid .fade-in:nth-child(2) { transition-delay: 0.15s; }
+.projects__grid .fade-in:nth-child(3) { transition-delay: 0.3s; }
+
+.achievements__grid .fade-in:nth-child(2) { transition-delay: 0.15s; }
+.achievements__grid .fade-in:nth-child(3) { transition-delay: 0.3s; }
+
+.skills__grid .fade-in:nth-child(2) { transition-delay: 0.15s; }

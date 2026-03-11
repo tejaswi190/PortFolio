@@ -1,0 +1,120 @@
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.projects__card {
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+}
+
+.projects__card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.projects__folder-icon {
+  font-size: 2rem;
+  color: var(--pink);
+}
+
+.projects__github-icon {
+  font-size: 1.3rem;
+  color: var(--text-muted);
+  transition: all var(--transition);
+  padding: 6px;
+}
+
+.projects__github-icon:hover {
+  color: var(--text-primary);
+  transform: translateY(-2px);
+}
+
+.projects__card h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+  transition: color var(--transition);
+}
+
+.projects__card:hover h3 {
+  color: var(--light-pink);
+}
+
+.projects__supervisor {
+  display: inline-block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+.projects__desc {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  margin-bottom: 16px;
+  flex-grow: 1;
+}
+
+.projects__metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 18px;
+  padding: 14px;
+  background: rgba(224, 64, 251, 0.04);
+  border-radius: 10px;
+  border: 1px solid rgba(224, 64, 251, 0.08);
+}
+
+.projects__metric {
+  text-align: center;
+}
+
+.projects__metric-value {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 700;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.projects__metric-label {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 500;
+}
+
+.projects__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.projects__tag {
+  font-size: 0.73rem;
+  padding: 3px 10px;
+  background: rgba(124, 77, 255, 0.08);
+  border-radius: 12px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+}

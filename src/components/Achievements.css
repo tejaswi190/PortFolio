@@ -1,0 +1,66 @@
+.achievements__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.achievements__card {
+  text-align: center;
+  padding: 36px 24px;
+}
+
+.achievements__icon {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  background: linear-gradient(135deg, #ffd54f, #ffab40);
+  border-radius: 50%;
+  color: #1a1a2e;
+  box-shadow: 0 4px 16px rgba(255, 213, 79, 0.2);
+}
+
+.achievements__exam {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.achievements__rank {
+  font-size: 1.8rem;
+  font-weight: 700;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+
+.achievements__extra {
+  display: inline-block;
+  font-size: 0.82rem;
+  color: var(--light-pink);
+  font-weight: 600;
+  padding: 2px 12px;
+  background: rgba(224, 64, 251, 0.08);
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.achievements__desc {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 400;
+  line-height: 1.5;
+  margin-top: 4px;
+}
